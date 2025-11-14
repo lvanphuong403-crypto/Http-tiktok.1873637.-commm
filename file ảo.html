@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tiktok lite</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 50px;
+        }
+        h1 {
+            color: pink;
+            font-size: 48px;
+            font-weight: bold;
+        }
+       
+        .text {
+            background: pink;
+            color: red;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+            font-size: 2rem;
+           
+            overflow: hidden; 
+            
+          
+            width: 20%;
+            text-align: center;
+            padding: 5px 0;
+            box-sizing: border-box; 
+          
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap; 
+           
+            width: 100%; 
+            height: auto; 
+            justify-content: flex-start; 
+        }
+    </style>
+</head>
+<body>
+    <h1>bảo ngọc xinh đẹp nhất thế giới</h1> 
+    
+   <a href="https://vt.tiktok.com/ZSy32qVSq/">ẤN VÀO ĐÂY</a>
+    
+    <div class="container" id="content"></div>
+
+    <script>
+        const container = document.getElementById("content");
+        const total = 50; // số lượng chữ
+        for (let i = 0; i < total; i++) {
+            const span = document.createElement("div");
+            span.className = "text";
+            span.textContent = "BẢO NGỌC ĐÁNG IU";
+            container.appendChild(span);
+        }
+    </script>
+</body>
+</html>
